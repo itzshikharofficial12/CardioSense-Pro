@@ -1,0 +1,4 @@
+numpy
+matplotlib
+scipy
+## Install these three to run main.py
